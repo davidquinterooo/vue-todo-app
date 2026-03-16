@@ -15,6 +15,9 @@ Una aplicación de gestión de tareas completamente funcional creada con **Vue 3
 - **Vue 3** — API de composición + `<script setup>` 
 - **CSS** — Estilos con alcance## Instalación
 
+##Imagen
+![Imagen de la aplicacion](screenshot.png)
+
 ## Instalatcion
 
 git clone https://github.com/davidquinterooo/vue-todo-app.git
